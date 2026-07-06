@@ -6,6 +6,7 @@ A simple Python HTTP server application running on AWS Lambda MicroVMs, demonstr
 
 1. **S3 Bucket** - To store application artifacts
 2. **IAM Build Role** - For Lambda to build MicroVM images
+3. **Update/ Install the latest version of AWS CLI on your local machine** - https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html
 
 ### Create IAM Build Role
 
