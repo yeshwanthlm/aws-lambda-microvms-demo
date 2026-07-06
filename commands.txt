@@ -1,0 +1,3 @@
+curl -X GET \
+  -H "X-aws-proxy-auth: YOUR_TOKEN_HERE" \
+  YOUR_ENDPOINT_HERE
